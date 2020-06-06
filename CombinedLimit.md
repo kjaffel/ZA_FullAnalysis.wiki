@@ -1,0 +1,1 @@
+[Manual to run combine ] (https://github.com/cms-analysis/HiggsAnalysis-CombinedLimit/wiki/settinguptheanalysis#preparing-the-datacard)
