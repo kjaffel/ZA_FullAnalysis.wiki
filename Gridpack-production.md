@@ -65,5 +65,5 @@ define vl~ = ve~ vm~ vt~
 generate p p > h3 z/h1, h3 > b b~, z > l+ l-
 output HToZATo2L2B_300_100
 ```
-- Link to 2HDM cards: https://github.com/cms-sw/genproductions/tree/60013422c59c7c56c39441896f296cb371094777/bin/MadGraph5_aMCatNLO/cards/production/13TeV/higgs/HToZATo2L2B
+- Check the [Link to 2HDM cards](https://github.com/cms-sw/genproductions/tree/60013422c59c7c56c39441896f296cb371094777/bin/MadGraph5_aMCatNLO/cards/production/13TeV/higgs/HToZATo2L2B)
 
