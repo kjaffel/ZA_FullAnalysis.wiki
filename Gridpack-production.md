@@ -67,3 +67,4 @@ output HToZATo2L2B_300_100
 ```
 - Check the [Link to 2HDM cards](https://github.com/cms-sw/genproductions/tree/60013422c59c7c56c39441896f296cb371094777/bin/MadGraph5_aMCatNLO/cards/production/13TeV/higgs/HToZATo2L2B)
 
+be careful you need to keep an eye of discussion and report of know MC issues [here](https://twiki.cern.ch/twiki/bin/view/CMS/MCKnownIssues) 
