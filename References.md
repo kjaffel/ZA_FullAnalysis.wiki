@@ -1,1 +1,1 @@
--[LHC HXSWG for BSM Higgs (WG3)](https://twiki.cern.ch/twiki/bin/view/LHCPhysics/LHCHXSWG3)
+- Benchmark[LHC HXSWG for BSM Higgs (WG3)](https://twiki.cern.ch/twiki/bin/view/LHCPhysics/LHCHXSWG3)
