@@ -1,1 +1,1 @@
-]Extended Higgs Meeting ](https://indico.cern.ch/event/961182/sessions/367439/#20201012) 12 Oct 2020
+[Extended Higgs Meeting ](https://indico.cern.ch/event/961182/sessions/367439/#20201012) 12 Oct 2020
