@@ -14,7 +14,7 @@ and you should install those that you wish to use into : `/nfs/user/kjaffel/lhap
  `` wget http://lhapdfsets.web.cern.ch/lhapdfsets/current/CT10nlo.tar.gz -O- | tar xz -C /nfs/user/kjaffel/lhapdf-6.3.0-sl7_amd64_gcc73/share/LHAPDF``
 
 ## SCRAM for developers of CMSSW [all in here](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideScram)
-- Running scram command, without any argument, will print the scram help about all the available commands. You do not need to learn all these commands, being a developer of a SCRAM-based project, you only need to know some basic scram commands. e.g. commands to
+Running scram command, without any argument, will print the scram help about all the available commands. You do not need to learn all these commands, being a developer of a SCRAM-based project, you only need to know some basic scram commands. e.g. commands to
 
     - search SCRAM about available SCRAM-based project for a given architecture
     - create a developer area based on a given release where a developer can compile/build/test 
