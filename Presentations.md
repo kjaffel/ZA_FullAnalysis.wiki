@@ -1,3 +1,3 @@
 - [Eos PhD Days 2020]( https://agenda.irmp.ucl.ac.be/event/4124/contributions/8568/ ) 
 - [Extended Higgs Meeting 12 Oct 2020](https://indico.cern.ch/event/961182/sessions/367439/#20201012) 
-- [cp3llbb meeting 29 Jan 2021](https://docs.google.com/presentation/d/1n1uQeuEnwOPBe-OXQwyUQtAdzTdL2kTq-DkQuEA6dvQ/edit?usp=sharing)
+- [CP3llbb meeting 29 Jan 2021, ZAQ&A](https://docs.google.com/presentation/d/1n1uQeuEnwOPBe-OXQwyUQtAdzTdL2kTq-DkQuEA6dvQ/edit?usp=sharing)
