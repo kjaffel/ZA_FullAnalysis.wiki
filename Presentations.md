@@ -1,5 +1,5 @@
 - [Eos PhD Days 2020]( https://agenda.irmp.ucl.ac.be/event/4124/contributions/8568/ ) 
 - [Extended Higgs Meeting 12 Oct 2020](https://indico.cern.ch/event/961182/sessions/367439/#20201012) 
-- [CP3llbb meeting ZA _bjetEnergy regression study](https://docs.google.com/presentation/d/1G_bxJFUXLhqGNzowwK9iLxuBnaUJSlt1q9bJXH1300A/edit?usp=sharing)
+- [CP3llbb meeting ZA _bjetEnergy regression study 6 Nov 2020](https://docs.google.com/presentation/d/1G_bxJFUXLhqGNzowwK9iLxuBnaUJSlt1q9bJXH1300A/edit?usp=sharing)
 - [ZAstatus and plans ](https://docs.google.com/presentation/d/1Sd9NMnbZL482eb1oGdBHWHZry9ZwKRtIIatWzT1_vrI/edit?usp=sharing)
 - [CP3llbb meeting 29 Jan 2021, ZAQ&A](https://docs.google.com/presentation/d/1n1uQeuEnwOPBe-OXQwyUQtAdzTdL2kTq-DkQuEA6dvQ/edit?usp=sharing)
