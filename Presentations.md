@@ -1,4 +1,4 @@
-- [Bamboo mini-workshop, 09 Dec 2019 ](https://docs.google.com/presentation/d/1G4iiahZGrEBHAq16M7lfWhaWEUuDjsmWE9XrOHyUCk0/edit?usp=sharing)
+- [Bamboo mini-workshop, 25 Oct 2019 ](https://docs.google.com/presentation/d/1G4iiahZGrEBHAq16M7lfWhaWEUuDjsmWE9XrOHyUCk0/edit?usp=sharing)
 - [WP3 Brussels meeting, 09 Dec 2019](https://docs.google.com/presentation/d/1a5W6wxZZ44T_h6i50EAGfwiX5is22JfWZRBpjeRoqbE/edit?usp=sharing)
 - [ Eos PhD Days 2020, 27 nov. 2020 ]( https://agenda.irmp.ucl.ac.be/event/4124/contributions/8568/ ) 
 - [Extended Higgs Meeting, 12 Oct 2020 ](https://indico.cern.ch/event/961182/sessions/367439/#20201012) 
