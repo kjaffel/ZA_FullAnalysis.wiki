@@ -1,4 +1,4 @@
-- [Eos PhD Days 2020]( https://agenda.irmp.ucl.ac.be/event/4124/contributions/8568/ ) 
+- [ 27 nov. 2020 : Eos PhD Days 2020]( https://agenda.irmp.ucl.ac.be/event/4124/contributions/8568/ ) 
 - [12 Oct 2020 : Extended Higgs Meeting ](https://indico.cern.ch/event/961182/sessions/367439/#20201012) 
 - [2 Nov 2020 : ZA Mid-Term Evaluation report ](https://docs.google.com/presentation/d/1IXkU6FzL3lVbiSfgymVRd-x3JGIHms1uOHKBjgf4uWM/edit?usp=sharing)
 - [6 Nov 2020 : CP3llbb internal meeting ZA _bjetEnergy regression study ](https://docs.google.com/presentation/d/1G_bxJFUXLhqGNzowwK9iLxuBnaUJSlt1q9bJXH1300A/edit?usp=sharing)
