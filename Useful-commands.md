@@ -1,6 +1,7 @@
 ## Serach for samples in cmsDAS:
 `dasgoclient -query 'dataset dataset=/DYJetsToLL_M-50_*_13TeV-amcatnloFXFX-pythia8/RunII*NanoAODv5*/NANOAODSIM'`
 ## Update your JER and JECDatabase 
+[ DAS documentation guide] (https://cms-http-group.web.cern.ch/cms-http-group/apidoc/das/current/ )
 `checkBambooCMSJetDatabaseCaches --cachedir cacheJEC/`
 ## IMPORTANT INFORMATION ABOUT PDF SETS
 LHAPDF no longer bundles PDF set data in the package tarball.
