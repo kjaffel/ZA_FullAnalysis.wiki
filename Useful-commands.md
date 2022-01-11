@@ -3,6 +3,14 @@
 [ DAS documentation guide](https://cms-http-group.web.cern.ch/cms-http-group/apidoc/das/current/ )
 ## Update your JER and JECDatabase 
 `checkBambooCMSJetDatabaseCaches --cachedir cacheJEC/`
+You can also try to update manualy by doing:
+```
+>>> import logging
+>>> logging.basicConfig(level=logging.DEBUG)
+>>> from CMSJMECalculators.jetdatabasecache import JetDatabaseCache
+>>> jrdatabase = JetDatabaseCache("JRDatabase", service="https://api.github.com/repos", repository="cms-jet/JRDatabase", branch="master", 
+>>> jrdatabase.getPayload("Summer20UL16_JRV3_DATA", "PtResolution", "AK4PFchs")
+```
 ## IMPORTANT INFORMATION ABOUT PDF SETS
 LHAPDF no longer bundles PDF set data in the package tarball.
 - The sets are instead all stored online at: http://lhapdfsets.web.cern.ch/lhapdfsets/current/
