@@ -35,3 +35,6 @@ Running scram command, without any argument, will print the scram help about all
 - Link : https://pdg.lbl.gov/2002/montecarlorpp.pdf
 ## cvfms very slow !!
 - try ``srun --partition=cp3 --qos=cp3 --time=0-02:00:00 --pty bash``
+
+## Replace with sed
+``sed -i 's|root://xrootd-cms\..*\.it//|/storage/data/cms|g' *.txt``
