@@ -2,7 +2,9 @@
 `dasgoclient -query 'dataset dataset=/DYJetsToLL_M-50_*_13TeV-amcatnloFXFX-pythia8/RunII*NanoAODv5*/NANOAODSIM'`
 [ DAS documentation guide](https://cms-http-group.web.cern.ch/cms-http-group/apidoc/das/current/ )
 ## Update your JER and JECDatabase 
-``checkCMSJMEDatabaseCaches --cachedir cacheJEC/``
+Recommended to run bambooRun command with:``--onlyprepare``
+
+or run ``checkCMSJMEDatabaseCaches --cachedir cacheJEC/``
 
 You can also try to update manually by doing:
 ```
