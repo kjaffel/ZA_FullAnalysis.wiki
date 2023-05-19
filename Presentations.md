@@ -1,8 +1,1 @@
-- [Bamboo mini-workshop, 25 Oct 2019 ](https://docs.google.com/presentation/d/1G4iiahZGrEBHAq16M7lfWhaWEUuDjsmWE9XrOHyUCk0/edit?usp=sharing)
-- [WP3 Brussels meeting, 09 Dec 2019](https://docs.google.com/presentation/d/1a5W6wxZZ44T_h6i50EAGfwiX5is22JfWZRBpjeRoqbE/edit?usp=sharing)
-- [ Eos PhD Days 2020, 27 nov. 2020 ]( https://agenda.irmp.ucl.ac.be/event/4124/contributions/8568/ ) 
-- [Extended Higgs Meeting, 12 Oct 2020 ](https://indico.cern.ch/event/961182/sessions/367439/#20201012) 
-- [ZA Mid-Term Evaluation report, 2 Nov 2020 ](https://docs.google.com/presentation/d/1IXkU6FzL3lVbiSfgymVRd-x3JGIHms1uOHKBjgf4uWM/edit?usp=sharing)
-- [CP3llbb internal meeting ZA _bjetEnergy regression study, 6 Nov 2020 ](https://docs.google.com/presentation/d/1G_bxJFUXLhqGNzowwK9iLxuBnaUJSlt1q9bJXH1300A/edit?usp=sharing)
-- [ZAstatus and plans ](https://docs.google.com/presentation/d/1Sd9NMnbZL482eb1oGdBHWHZry9ZwKRtIIatWzT1_vrI/edit?usp=sharing)
-- [CP3llbb internal meeting 29 Jan 2021, ZAQ&A](https://docs.google.com/presentation/d/1n1uQeuEnwOPBe-OXQwyUQtAdzTdL2kTq-DkQuEA6dvQ/edit?usp=sharing)
+wip
